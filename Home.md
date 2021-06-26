@@ -30,7 +30,7 @@ This project was developed in the context of [Project in Informatics](https://ww
 
 
 # User guide
-To learn about the project in more detail and to answer questions about implementation and usage, check the [technical report](), available in the project's repository
+To learn about the project in more detail and to answer questions about implementation and usage, check the [technical report](https://github.com/itskikat/firelab/blob/main/documentation/PI_FIRELab_Report.pdf), available in the project's repository
 
 # Release notes
 The summary of all releases can be found at the [Github repository releases page](https://github.com/itskikat/firelab/releases)
